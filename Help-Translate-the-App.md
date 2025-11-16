@@ -1,4 +1,4 @@
-Hi! 🌍
+Hi! 🌍  
 Would you like to contribute to the development of this app?  
 You can help by translating it into your native language!
 
